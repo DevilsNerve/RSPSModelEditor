@@ -1,0 +1,19 @@
+# Rebuild inputs and outputs
+/original/
+/build/
+/dist/
+/tools/*.jar
+/savedmodels/
+
+# Runtime and diagnostic artifacts
+*.class
+*.jar
+*.log
+*.tmp
+hs_err_pid*
+
+# IDE and OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

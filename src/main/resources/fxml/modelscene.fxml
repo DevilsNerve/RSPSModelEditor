@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXSlider?>
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.scene.control.Accordion?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<fx:root id="mainpane" fx:id="mainPane" prefHeight="864.0" prefWidth="1392.0" stylesheets="@../css/anothertheme.css" type="AnchorPane" xmlns="http://javafx.com/javafx/16" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <VBox fx:id="mainVBox" layoutX="1140.0" layoutY="36.0" prefHeight="827.0" prefWidth="245.0" spacing="5.0">
+         <children>
+            <Accordion prefWidth="100.0">
+               <panes>
+                  <TitledPane animated="false" text="Render settings">
+                     <content>
+                        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                           <children>
+                              <VBox prefHeight="180.0" prefWidth="200.0" spacing="3.0">
+                                 <children>
+                                    <CheckBox fx:id="wireframeCheckBox" mnemonicParsing="false" text="Wireframe" />
+                                    <CheckBox fx:id="displayVerticesCheckBox" mnemonicParsing="false" text="Display vertices" />
+                                    <CheckBox fx:id="displayEdgesCheckBox" mnemonicParsing="false" text="Display edges" />
+                                 </children>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                     </content>
+                  </TitledPane>
+                  <TitledPane animated="false" prefWidth="138.0" text="Light Settings">
+                     <content>
+                        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="271.0" prefWidth="121.0">
+                           <children>
+                              <VBox layoutX="-1.0" prefHeight="248.0" prefWidth="116.0" spacing="3.0">
+                                 <children>
+                                    <ColorPicker fx:id="ambientColorPicker" promptText="Ambient Color" />
+                                    <ColorPicker fx:id="pointLightColorPicker" />
+                                    <Slider fx:id="pointLightXSlider" blockIncrement="1.0" max="1000.0" min="-1000.0" />
+                                    <Slider fx:id="pointLightYSlider" blockIncrement="1.0" max="1000.0" min="-1000.0" />
+                                    <Slider fx:id="pointLightZSlider" blockIncrement="1.0" max="1000.0" min="-1000.0" />
+                                    <Slider fx:id="pointLightConstantAttenuation" blockIncrement="0.01" max="1.0" min="-1.0" showTickLabels="true" />
+                                    <Slider fx:id="pointLightLinearAttenuation" blockIncrement="0.01" max="1.0" min="-1.0" showTickLabels="true" />
+                                    <Slider fx:id="pointLightQuadraticAttenuation" blockIncrement="0.01" max="1.0" min="-1.0" prefWidth="100.0" showTickLabels="true" />
+                                 </children>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                     </content>
+                  </TitledPane>
+                  <TitledPane animated="false" text="Material Settings">
+                     <content>
+                        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="497.0" prefWidth="243.0">
+                           <children>
+                              <HBox layoutX="2.0" layoutY="2.0" prefHeight="25.0" prefWidth="239.0" spacing="5.0">
+                                 <children>
+                                    <Button mnemonicParsing="false" text="New" />
+                                    <Button mnemonicParsing="false" text="Clone" />
+                                    <Button mnemonicParsing="false" text="Delete" />
+                                    <MenuButton mnemonicParsing="false" text="Misc">
+                                       <items>
+                                          <MenuItem mnemonicParsing="false" text="Delete All" />
+                                       </items>
+                                    </MenuButton>
+                                 </children>
+                              </HBox>
+                              <ListView fx:id="materialView" layoutX="2.0" layoutY="30.0" prefHeight="426.0" prefWidth="238.0" />
+                           </children>
+                        </AnchorPane>
+                     </content>
+                  </TitledPane>
+                  <TitledPane fx:id="preferencesPane" animated="false" text="Preferences" />
+                  <TitledPane fx:id="animationPane" animated="false" layoutX="10.0" layoutY="85.0" text="Animation" />
+               </panes>
+            </Accordion>
+            <VBox prefHeight="74.0" prefWidth="112.0" spacing="5.0">
+               <children>
+                  <RadioButton fx:id="paintModeButton" mnemonicParsing="false" selected="true" text="Painting" />
+                  <RadioButton fx:id="selectionModeButton" layoutX="10.0" layoutY="10.0" mnemonicParsing="false" text="Triangle picking" />
+                  <RadioButton fx:id="pickingModeButton" layoutX="10.0" layoutY="27.0" mnemonicParsing="false" text="Vertex picking" />
+                  <CheckBox fx:id="editingCoordsBox" mnemonicParsing="false" text="Editing tex coords" />
+                  <CheckBox fx:id="editingParticlesBox" layoutX="10.0" layoutY="76.0" mnemonicParsing="false" text="Editing particles" />
+                  <TextField fx:id="particleIndexField" layoutX="10.0" layoutY="120.0" promptText="Particle index" />
+                  <TextField fx:id="newIdField" promptText="New model id" />
+               </children>
+            </VBox>
+            <JFXSlider fx:id="scaleSlider" blockIncrement="1.0" disable="true" value="1.0" />
+         </children>
+      </VBox>
+      <AnchorPane fx:id="modelPane" layoutX="162.0" layoutY="36.0" prefHeight="794.0" prefWidth="963.0" />
+      <ListView fx:id="modelView" layoutX="14.0" layoutY="36.0" prefHeight="720.0" prefWidth="148.0" />
+      <TextField fx:id="searchField" layoutX="14.0" layoutY="834.0" prefHeight="25.0" prefWidth="148.0" promptText="Search" />
+      <ChoiceBox fx:id="searchTypeBox" layoutX="169.0" layoutY="834.0" prefHeight="25.0" prefWidth="148.0" value="Item Search">
+         <items>
+            <FXCollections fx:factory="observableArrayList">
+               <String fx:value="Item Search" />
+               <String fx:value="Object Search" />
+               <String fx:value="NPC Search" />
+               <String fx:value="ID Search" />
+            </FXCollections>
+         </items>
+      </ChoiceBox>
+      <MenuBar id="menuBar" layoutX="4.0" layoutY="2.0">
+         <menus>
+            <Menu mnemonicParsing="false" text="File">
+               <items>
+                  <MenuItem fx:id="loadCacheMenuItem" mnemonicParsing="false" text="Load cache" />
+                  <MenuItem fx:id="settingsMenuItem" mnemonicParsing="false" text="Settings" />
+                  <MenuItem fx:id="saveMenuItem" mnemonicParsing="false" text="Save" />
+               </items>
+            </Menu>
+         </menus>
+      </MenuBar>
+      <Label fx:id="animationInfoLabel" layoutX="166.0" layoutY="6.0" textFill="WHITE">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Label>
+   </children>
+</fx:root>
