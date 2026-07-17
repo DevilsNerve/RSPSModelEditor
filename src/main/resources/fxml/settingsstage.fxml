@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXColorPicker?>
+<?import com.jfoenix.controls.JFXSlider?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+
+<fx:root maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="393.0" prefWidth="234.0" type="AnchorPane" xmlns="http://javafx.com/javafx/15.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <VBox layoutX="3.0" layoutY="3.0" prefHeight="387.0" prefWidth="147.0" spacing="5.0">
+         <children>
+            <Label text="Highlighted face color" underline="true" />
+            <JFXColorPicker fx:id="facesColorPicker">
+               <value>
+                  <Color blue="1.0" />
+               </value>
+            </JFXColorPicker>
+            <Label layoutX="10.0" layoutY="10.0" text="Highlighted vertex color" underline="true" />
+            <JFXColorPicker fx:id="verticesColorPicker" layoutX="10.0" layoutY="10.0" />
+            <Label layoutX="10.0" layoutY="62.0" text="Background color" underline="true" />
+            <JFXColorPicker fx:id="bgColorPicker" layoutX="10.0" layoutY="40.0">
+               <value>
+                  <Color red="0.09803921729326248" green="0.09803921729326248" blue="0.09803921729326248" />
+               </value>
+            </JFXColorPicker>
+            <Label layoutX="10.0" layoutY="114.0" text="Grid color" underline="true" />
+            <JFXColorPicker fx:id="gridColorPicker" layoutX="10.0" layoutY="136.0">
+               <value>
+                  <Color />
+               </value>
+            </JFXColorPicker>
+            <CheckBox fx:id="closeOnEsc" mnemonicParsing="false" selected="true" text="Close stage on esc" />
+            <CheckBox fx:id="stagesDraggable" mnemonicParsing="false" selected="true" text="Stages Draggable" />
+            <CheckBox fx:id="depthTestVertices" mnemonicParsing="false" selected="true" text="Depth test vertices" />
+            <CheckBox fx:id="animateTextures" layoutX="10.0" layoutY="262.0" mnemonicParsing="false" text="Animate Textures" />
+            <Label text="Animation speed" underline="true" />
+            <JFXSlider fx:id="animatingSpeedSlider" blockIncrement="1.0" max="10.0" min="1.0" value="2.0" />
+            <Label layoutX="10.0" layoutY="306.0" text="Animation direction" underline="true" />
+            <ChoiceBox fx:id="animationDirectionChoiceBox" prefWidth="150.0" />
+         </children>
+      </VBox>
+   </children>
+</fx:root>

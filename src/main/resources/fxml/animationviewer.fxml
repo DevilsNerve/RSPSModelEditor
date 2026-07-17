@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXSlider?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+
+<fx:root prefHeight="400.0" prefWidth="600.0" type="AnchorPane" xmlns="http://javafx.com/javafx/16" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <ListView fx:id="definitionView" layoutX="9.0" layoutY="31.0" prefHeight="336.0" prefWidth="176.0" />
+      <TextField fx:id="definitionSearchField" layoutX="9.0" layoutY="370.0" prefHeight="25.0" prefWidth="176.0" />
+      <ChoiceBox fx:id="typeChoiceBox" layoutX="212.0" layoutY="370.0" prefHeight="25.0" prefWidth="176.0" />
+      <ListView fx:id="idsView" layoutX="414.0" layoutY="32.0" prefHeight="336.0" prefWidth="176.0" />
+      <TextField fx:id="idsSearchField" layoutX="414.0" layoutY="370.0" prefHeight="25.0" prefWidth="176.0" />
+      <VBox layoutX="202.0" layoutY="31.0" prefHeight="336.0" prefWidth="196.0">
+         <children>
+            <Label text="FPS" />
+            <JFXSlider fx:id="fpsSlider" blockIncrement="1.0" max="1000.0" min="10.0" prefWidth="181.0" value="1000.0" />
+         </children>
+      </VBox>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="TRANSPARENT" height="336.0" layoutX="200.0" layoutY="31.0" stroke="BLACK" strokeType="INSIDE" width="200.0" />
+   </children>
+</fx:root>

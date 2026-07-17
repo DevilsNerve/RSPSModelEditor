@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXColorPicker?>
+<?import com.jfoenix.controls.JFXSlider?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<fx:root id="mainpane" fx:id="mainPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="320.0" prefWidth="370.0" type="AnchorPane" xmlns="http://javafx.com/javafx/15.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <VBox fx:id="samplingVBox" layoutX="7.0" layoutY="29.0" prefHeight="252.0" prefWidth="111.0" spacing="5.0">
+         <children>
+            <Label text="UV constraints" underline="true" />
+            <Label text="U lower bound" />
+            <JFXSlider fx:id="uLowerBoundSlider" blockIncrement="0.01" layoutX="10.0" layoutY="72.0" max="1.0" value="0.0" />
+            <Line startX="-100.0" />
+            <Label layoutX="10.0" layoutY="115.0" text="U upper bound" />
+            <JFXSlider fx:id="uUpperBoundSlider" blockIncrement="0.01" layoutX="10.0" layoutY="137.0" max="1.0" value="1.0" />
+            <Line layoutX="116.0" layoutY="74.0" startX="-100.0" />
+            <Label layoutX="10.0" layoutY="156.0" text="V lower bound" />
+            <JFXSlider fx:id="vLowerBoundSlider" blockIncrement="0.01" layoutX="10.0" layoutY="178.0" max="1.0" value="0.0" />
+            <Line layoutX="116.0" layoutY="121.0" startX="-100.0" />
+            <Label layoutX="10.0" layoutY="197.0" text="V upper bound" />
+            <JFXSlider fx:id="vUpperBoundSlider" blockIncrement="0.01" layoutX="10.0" layoutY="219.0" max="1.0" value="1.0" />
+            <Line layoutX="116.0" layoutY="168.0" startX="-100.0" />
+            <Label layoutX="10.0" layoutY="133.0" text="Iterations" />
+            <JFXSlider fx:id="iterationsSlider" blockIncrement="50.0" layoutX="10.0" layoutY="155.0" max="50000.0" value="1000.0" />
+         </children>
+         <padding>
+            <Insets left="5.0" right="5.0" />
+         </padding>
+      </VBox>
+      <ListView fx:id="texPointView" layoutX="127.0" layoutY="143.0" prefHeight="127.0" prefWidth="115.0" />
+      <JFXColorPicker fx:id="colorPicker" layoutX="250.0" layoutY="2.0" prefHeight="25.0" prefWidth="115.0">
+         <value>
+            <Color red="0.21296297013759613" green="0.4753086566925049" blue="1.0" />
+         </value></JFXColorPicker>
+      <ListView fx:id="textureView" layoutX="250.0" layoutY="29.0" prefHeight="241.0" prefWidth="115.0" />
+      <VBox fx:id="texturePointsVBox" layoutX="129.0" layoutY="29.0" prefHeight="78.0" prefWidth="115.0" spacing="5.0">
+         <children>
+            <Label text="Texture points" underline="true" />
+            <JFXSlider fx:id="aTexSlider" />
+            <JFXSlider fx:id="bTexSlider" />
+            <JFXSlider fx:id="cTexSlider" />
+         </children>
+         <padding>
+            <Insets left="5.0" right="5.0" />
+         </padding>
+      </VBox>
+      <Label layoutX="7.0" layoutY="5.0" prefHeight="19.0" prefWidth="115.0" text="Random sampling" underline="true">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Label>
+      <Label layoutX="129.0" layoutY="5.0" text="Mapping details" underline="true">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Label>
+      <TextField fx:id="priorityField" layoutX="151.0" layoutY="291.0" prefHeight="25.0" prefWidth="97.0" promptText="Priority" />
+      <Label layoutX="295.0" layoutY="278.0" text="Alpha" />
+      <JFXSlider fx:id="alphaSlider" blockIncrement="1.0" layoutX="253.0" layoutY="296.0" max="255.0" prefHeight="14.0" prefWidth="111.0" />
+      <Label layoutX="181.0" layoutY="273.0" text="Priority" />
+   </children>
+</fx:root>

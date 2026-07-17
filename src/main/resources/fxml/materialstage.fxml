@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXColorPicker?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TreeView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.paint.Color?>
+
+<fx:root prefHeight="421.0" prefWidth="364.0" type="AnchorPane" xmlns="http://javafx.com/javafx/15.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <ListView fx:id="textureView" layoutX="237.0" layoutY="44.0" prefHeight="316.0" prefWidth="115.0" />
+      <JFXColorPicker fx:id="colorPicker" layoutX="245.0" layoutY="13.0">
+         <value>
+            <Color red="0.07456140220165253" green="0.4622806906700134" blue="0.6710526347160339" />
+         </value>
+      </JFXColorPicker>
+      <HBox layoutX="16.0" layoutY="371.0" prefHeight="25.0" prefWidth="338.0" spacing="14.0">
+         <children>
+            <CheckBox fx:id="facesCheckBox" mnemonicParsing="false" text="Highlight faces" />
+            <CheckBox fx:id="verticesCheckBox" layoutX="184.0" layoutY="10.0" mnemonicParsing="false" text="Highlight vertices" />
+            <CheckBox fx:id="infoCheckBox" layoutX="125.0" layoutY="10.0" mnemonicParsing="false" text="Show info" />
+         </children>
+      </HBox>
+      <TreeView fx:id="materialView" layoutX="14.0" layoutY="13.0" prefHeight="347.0" prefWidth="200.0" />
+   </children>
+</fx:root>
